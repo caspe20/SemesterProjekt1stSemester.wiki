@@ -7,6 +7,7 @@ Emil, Jens, Pernille, Martin, Casper.
 * Fremlagt vores poster
 * Arbejdet videre på posteren.
 * Lavet udkast til problemanalysen til Rapporten.
+* Konverterede logbogen til GitHub.
 
 # Næste gang (*Torsdag d. 8/10-20*)?
 * Forberedelse til produktion af tidsplan.
