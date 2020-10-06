@@ -1,6 +1,6 @@
 [Logbog](home)
 
-[Første gruppemøde](22 9 20 Første Gruppe Møde)
+[Første gruppemøde](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/22-9-20-F%C3%B8rste-Gruppe-M%C3%B8de)
 
 * [Gruppekontrakt D. 24/9-20](24 9 20 Gruppekontrakt)
 * [Renskrivning af gruppekontrakt D. 29/9-20](29 9 20 Renskrivning af Gruppekontrakt)
