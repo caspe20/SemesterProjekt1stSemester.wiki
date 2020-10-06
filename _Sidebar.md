@@ -1,5 +1,7 @@
 [Logbog](home)
+
 [Første gruppemøde](22 9 20 Første Gruppe Møde)
+
 * [Gruppekontrakt D. 24/9-20](24 9 20 Gruppekontrakt)
 * [Renskrivning af gruppekontrakt D. 29/9-20](29 9 20 Renskrivning af Gruppekontrakt)
 * [Dannelse af problemformulering](30 9 20 Dannelse af problemformulering)
