@@ -1,2 +1,2 @@
 [Logbog](home)
-* [Første gruppemøde (D. 22/9 - 2020)](D. 22.9 Gruppekontrakt)
+* [Første gruppemøde D. 22/9-20](D. 22.9 Gruppekontrakt)
