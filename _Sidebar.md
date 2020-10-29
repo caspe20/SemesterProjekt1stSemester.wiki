@@ -9,3 +9,5 @@
 * [D. 6/10-20 - Fremlæggelse af poster](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/6-10-20-Freml%C3%A6ggelse-af-poster)
 * [D. 22/10-20 - Raportskrivning](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/22-10-2020---Raportskrivning)
 * [D. 27/10-20 - Videre udvikling af Analyse](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/D.-27-10---Videre-udvikling-af-analyse)
+* [D. 29/10-20 - Arbejdet videre på analysen Analyse](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/D.-29-10---Arbejdet-videre-p%C3%A5-analysen)
+
