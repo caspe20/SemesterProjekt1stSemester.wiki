@@ -1,4 +1,3 @@
-# D. 29/10 - Arbejdet videre på analysen
 ## Fremmøde
 Emil, Pernille, Jens, Martin og Simon
 
