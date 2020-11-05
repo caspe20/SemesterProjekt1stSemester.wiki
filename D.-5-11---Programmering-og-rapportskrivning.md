@@ -4,7 +4,7 @@ Casper, Pernille, Jens, Martin og Simon
 ## Dagsplan
 - Programmering af spil (Casper og Jens)
 - Opsætning af rapport (Pernille, Martin og Simon)
-- Casper har givet introduktion til citationsværktøjet [Cite This](https://chrome.google.com/webstore/detail/citationsy-cite-websites/ananhmnkepfflgfdklgcdpgdngejokkn)
+- Casper har givet introduktion til citationsværktøjet [Citationsy](https://chrome.google.com/webstore/detail/citationsy-cite-websites/ananhmnkepfflgfdklgcdpgdngejokkn)
 - Vi har struktureret arbejdet med rapporten således, at vi nu begynder at besvare vores underspørgsmål i rapporten "Hovedtekst"-afsnit. Al tekst som skrives i dette afsnit skal være med referencer. Vi skriver referencer som slutnoter i Chigago-formatet. Hvis man er i tvivl om, hvordan det skal gøres, så henvis med et link :)
 
 ## Til næste gang
