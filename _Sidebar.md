@@ -12,3 +12,4 @@
 * [D. 29/10-20 - Arbejdet videre på analysen Analyse](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/D.-29-10---Arbejdet-videre-p%C3%A5-analysen)
 * [D. 3/11-20 - Start på programmering Analyse](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/D.-3-11---Start-p%C3%A5-programmering)
 * [D. 5/11-20 - Programmering og rapportskrivning](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/D.-5-11---Programmering-og-rapportskrivning)
+* [D. 9/11-20 - Dagen før aflevering af iteration 1 ()
