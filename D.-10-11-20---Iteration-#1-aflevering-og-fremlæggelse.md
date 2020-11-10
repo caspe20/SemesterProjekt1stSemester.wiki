@@ -1,7 +1,7 @@
 ## Fremmøde
 Simon, Jens, Pernille, Martin, Casper
 
-*Udeblivende:*
+**Udeblivende:**
 Emil
 
 # Dagsorden
