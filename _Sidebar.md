@@ -15,4 +15,4 @@
 * [D. 9/11-20 - Dagen før aflevering af iteration 1](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/D.-9-11---Dagen-f%C3%B8r-aflevering-af-iteration-1)
 * [D. 10/11-20 - Iteration #1 aflevering og fremlæggelse](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/D.-10-11-20---Iteration-%231-aflevering-og-freml%C3%A6ggelse)
 
-* [D. 19/11-20 - Start på GUI](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/D.-17-11-2020:-Start-p%C3%A5-GUI)
+* [D. 17/11-20 - Start på GUI](https://github.com/caspe20/SemesterProjekt1stSemester/wiki/D.-17-11-2020:-Start-p%C3%A5-GUI)
